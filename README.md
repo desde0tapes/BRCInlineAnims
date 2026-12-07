@@ -62,9 +62,14 @@ Adjust the YOffset if needed (usually anything from the default value or anythin
 Uhh dont reccomend altering the Delay values unless you want to.
 
 ### KNOWN BUG
-Using Millenium Winterland mod gets the idle animations on inline broken, so just beware! (probably because of the snow walk draw effect)  
 
+Uncompability with Millenium Winterland:
+
+Using Millenium Winterland mod gets the idle animations on inline broken, so it auto disables on start. And prints a log about it in the logfile.
+Bug in previous versions with Millenium Winterland and BRCInlineAnims:
 ![Known Bug](https://archive.org/download/akrk3wark/akrk3wark.png)
+
+In the newest version, now it will just disable BRCInlineAnims on start and print the log with the notice to avoid the broken animations.
 
 ### FAQ
 **Do other characters can see it on ACN?**  

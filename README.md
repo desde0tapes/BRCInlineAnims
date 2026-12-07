@@ -41,6 +41,17 @@ In other words, I tried to address the stuff NewTrix is currently lacking! And y
 
 
 ---
+## WHATS NEW? NEW FEATURES IN LATEST VERSION:
+
+### NEW NEWTRIX PATCHES
+
+1. no more idle animator error when jumping off a grind after doing a custom grind animation.
+
+2. no more on-foot bug when descending a vert
+
+3. live air inline tricks!
+
+---
 
 ### UPDATE INSTRUCTIONS
 Replace the old `.dll` with the new one.
@@ -61,12 +72,13 @@ Adjust the YOffset if needed (usually anything from the default value or anythin
 
 Uhh dont reccomend altering the Delay values unless you want to.
 
-### KNOWN BUG
+### KNOWN BUG IN OLDER VERSIONS:
 
 Uncompability with Millenium Winterland:
 
-Using Millenium Winterland mod gets the idle animations on inline broken, so it auto disables on start. And prints a log about it in the logfile.
-Bug in previous versions with Millenium Winterland and BRCInlineAnims:
+Using Millenium Winterland used to get the idle animations on inline broken, so it auto disables on start. And prints a log about it in the logfile.
+
+How the Bug looked in previous versions with Millenium Winterland and BRCInlineAnims:
 ![Known Bug](https://archive.org/download/akrk3wark/akrk3wark.png)
 
 In the newest version, now it will just disable BRCInlineAnims on start and print the log with the notice to avoid the broken animations.

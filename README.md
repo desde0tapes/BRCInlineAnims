@@ -1,5 +1,8 @@
 ## BRCInlineAnims
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2f38a452-d22d-4574-8c97-f53fb1b16f5e" />
+
+
 ### BunchOfEmotes, Base emotes for Inline Skating, Inline Idle, Inline Boosting + Running!
 
 ---
